@@ -15,8 +15,10 @@ updates:
     directory: "/" # Location of package manifests
     patterns: ["*"]
     multi-ecosystem-group: "infrastructure"
+    open-pull-requests-limit: 0
     
   - package-ecosystem: "github-actions"
     directory: "/"
     patterns: ["*"]
     multi-ecosystem-group: "infrastructure"
+    open-pull-requests-limit: 0
