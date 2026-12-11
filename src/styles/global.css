@@ -304,13 +304,17 @@ ul.work-list .head {
 }
 ul.work-list .name {
 	font-family: var(--font-serif);
-	font-size: 21px;
+	font-size: 19px;
 	font-weight: 600;
 	letter-spacing: -0.012em;
 	color: hsl(var(--theme-text));
 	transition: color 0.2s ease;
-	word-wrap: break-word;
-	overflow-wrap: anywhere;
+	max-width: 545px;
+	/* word-wrap: break-word; */
+	/* overflow-wrap: anywhere; */
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
 }
 ul.work-list a:hover .name,
 ul.work-list a:focus-visible .name {

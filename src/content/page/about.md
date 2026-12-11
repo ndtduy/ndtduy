@@ -1,14 +1,14 @@
 ---
 title: About
-description: A short introduction. Replace this in src/content/page/about.md.
+description: A brief summary about Duy Nguyen.
 ---
 
-This is the About page. It's a markdown file at `src/content/page/about.md` — edit it freely. The shape is intentionally unstructured so you can write a paragraph, a list, a CV, or whatever fits.
+My name is Tuong-Duy, and I'm a Master student at & previously graduated from VNUHCM-University of Science, specializing in AI Engineering and Software Development. I have a knack for algorithms, with a good foundation in OOP, Statistical Learning, and Generative AI/LLM, through coursework and prior projects.
 
-A few example bullets to get going:
+A few more information:
 
-- 👋 One-line intro — what you do, where, since when.
-- 🛠 The tools you reach for first.
-- 📝 What you tend to write about here.
+- 👋 Hands-on experiences in model training, deployment; in backend development.
+- 🛠 Familiar with AI coding agents and Agentic AI.
+- 📝 Not now but, I want to try to write blogs on this site.
 
-Find me on [GitHub](https://github.com/ndtduy), [LinkedIn](https://www.linkedin.com/in/ndtduy0610/), or by [email](mailto:ndtduy061003@gmail.com).
+Find me on [GitHub](https://github.com/ndtduy), [LinkedIn](https://www.linkedin.com/in/ndtduy0610/), [Discord](https://discord.com/users/894820162765725777), [Telegram](https://t.me/ndtduy0610) or [email](mailto:ndtduy061003@gmail.com).

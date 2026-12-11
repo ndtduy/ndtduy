@@ -1,0 +1,121 @@
+---
+import { publication } from "@/data/publication";
+import PageLayout from "@/layouts/Base.astro";
+import { absoluteUrl } from "@/utils/path";
+import { Schema } from "astro-seo-schema";
+
+const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
+---
+
+<PageLayout meta={{ title: "Research" }}>
+	<Schema
+		slot="head"
+		item={{
+			"@context": "https://schema.org",
+			"@type": "BreadcrumbList",
+			itemListElement: [
+				{
+					"@type": "ListItem",
+					position: 1,
+					name: "Home",
+					item: siteUrl("/"),
+				},
+				{
+					"@type": "ListItem",
+					position: 2,
+					name: "Research",
+					item: siteUrl("/research"),
+				},
+			],
+		}}
+	/>
+	<section class="work" aria-labelledby="work-label">
+		<div class="research-label" id="research-interests">Research Interests</div>
+		<p class="intro">
+			I am passionate about understanding and advancing the capabilities of AI models in meaningful aspects while keeping their safety and trustworthiness in mind. I am curious about my research and excited by its potential impact.
+		</p>
+		<div class="interests" id="interests">
+			<p><b>LLMs/Multimodality</b></p>
+			<span class="sep"><b>·</b></span>
+			<p><b>Information Retrieval & RAG</b></p>
+			<span class="sep"><b>·</b></span>
+			<p><b>Trustworthy AI & Robustness</b></p>
+			<span class="sep"><b>·</b></span>
+			<p><b>Embodied AI, Edge AI</b></p>
+		</div>
+		<div class="research-label" id="section-label">Publication</div>
+		<ul class="work-list">
+			{
+				publication.map((item) => (
+					<li>
+						<a href={item.href} rel="noreferrer" target="_blank">
+							<div class="head">
+								<span class="name">{item.name}</span>
+								{item.badge && <span class="badge">{item.badge}</span>}
+							</div>
+							<p>
+							{item.publ}
+							<span class="sep">·</span>
+							{item.date}
+							</p>
+							<p class="href-desc">{item.href}</p>
+						</a>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+</PageLayout>
+
+<style>
+	.work {
+		margin-bottom: 88px;
+	}
+	.research-label {
+		font-family: var(--font-sans);
+		font-size: 11.5px;
+		font-weight: 500;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: hsl(var(--theme-text) / 0.72);
+		margin-bottom: 15px;
+	}
+	.interests {
+		font-family: var(--font-sans);
+		font-size: 12px;
+		margin-bottom: 25px;
+		max-width: 90ch;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 14px;
+		justify-content: flex-start;
+	}
+	.intro {
+		font-family: var(--font-serif);
+		font-size: 17px;
+		line-height: 1.7;
+		color: hsl(var(--theme-text));
+		margin: 0 0 10px;
+		max-width: 72ch;
+		text-wrap: pretty;
+	}
+	.href-desc {
+		font-family: var(--font-mono);
+		font-size: 13px;
+	}
+
+	@media (max-width: 720px) {
+		.intro {
+			font-size: 17px;
+			margin-bottom: 28px;
+		}
+	}
+	@media (max-width: 420px) {
+		.work {
+			margin-bottom: 56px;
+		}
+		.intro {
+			font-size: 16.5px;
+		}
+	}
+</style>

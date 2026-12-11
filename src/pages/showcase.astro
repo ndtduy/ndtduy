@@ -40,7 +40,7 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
                     <li>
                         <a href={item.href} rel="noreferrer" target="_blank">
                             <div class="project-image">
-                                <img src={withBase("/social-card.png")} alt={`${item.name} preview`} loading="lazy" />
+                                <img src={withBase(item.img)} alt={`${item.name} preview`} loading="lazy" />
                             </div>
 
                             <div class="project-content">

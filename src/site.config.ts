@@ -12,11 +12,11 @@ export const siteConfig: SiteConfig = {
 		},
 	},
 	description:
-		"Hi there!",
+		"My name is Tuong-Duy, and I’m a Master student at & previously graduated from VNUHCM-University of Science.",
 	lang: "en-US",
 	ogLocale: "en_US",
 	sortPostsByUpdatedDate: false,
-	title: "Duy Nguyen D. T.",
+	title: "Duy Nguyen",
 	hideThemeCredit: false,
 	profile: {
 		name: "Nguyen Dang Tuong Duy",
@@ -57,8 +57,8 @@ export const menuLinks: { path: string; title: string }[] = [
 		title: "Projects",
 	},
 	{
-		path: "/publication/",
-		title: "Publication",
+		path: "/research/",
+		title: "Research",
 	},
 	{
 		path: "/about/",
