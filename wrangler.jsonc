@@ -12,5 +12,6 @@
 		"directory": "./dist",
 		"not_found_handling": "404-page"
 	},
-	"previews": {}
+	"previews": {},
+	"preview_urls": true
 }
