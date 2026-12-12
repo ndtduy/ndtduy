@@ -14,6 +14,9 @@ updates:
   - package-ecosystem: "npm" # See documentation for possible values
     directory: "/" # Location of package manifests
     patterns: ["*"]
+    ignore:
+      - dependency-name: "typescript"
+        versions: ["7.x"]
     multi-ecosystem-group: "infrastructure"
     
   - package-ecosystem: "github-actions"
