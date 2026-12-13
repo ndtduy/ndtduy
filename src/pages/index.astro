@@ -18,6 +18,9 @@ const featured = timelinePosts[0];
 const rest = timelinePosts.slice(1);
 const archiveCount = allPosts.length;
 
+const SHOWCASE_LIMIT = 2;
+const showcaseEntries = showcase.slice(0, SHOWCASE_LIMIT);
+
 const profile = siteConfig.profile;
 const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 ---
@@ -132,7 +135,7 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 		<section class="work" aria-labelledby="work-label">
 			<div class="section-label" id="work-label">Showcase</div>
 			<ul class="work-list">
-				{showcase.map((item, idx) => (
+				{showcaseEntries.map((item, idx) => (
 					<li style={`--i: ${idx + 1}`}>
 						<a href={item.href} rel="noreferrer" target="_blank">
 							<div class="project-image">
