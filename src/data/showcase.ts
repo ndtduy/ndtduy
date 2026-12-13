@@ -24,10 +24,11 @@ export const showcase: ShowcaseItem[] = [
 		desc: "In order to preserve the privacy of license plate information of public datasets, the project pursued the application of Adversarial Attack via Pertubation method.",
 		img: "showcase/adversarial-examples-visualize-ideas.png"
 	},
-	// {
-	// 	name: "Research Note",
-	// 	href: "https://github.com/example/paper",
-	// 	stack: "Python · Algorithms",
-	// 	desc: "Showcase entries don't have to be products — a write-up, a paper repo, a one-off experiment all fit. The list is rendered in order; reorder to taste.",
-	// },
+	{
+		name: "Visual Question Answering on Radiology Image with BLIP",
+		href: "https://github.com/ndtduy/blip-vqa-rad",
+		stack: "PyTorch · Hugging Face Transformer · VQA",
+		desc: "Web app powered the BLIP pre-trained model with 400M parameters using a radiology image dataset consists of 2244 question-answer pairs on 314 images, for Radiology Imaging VQA.",
+		img : "showcase/vqa-example.png"
+	},
 ];
