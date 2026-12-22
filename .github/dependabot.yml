@@ -15,7 +15,7 @@ updates:
     directory: "/" # Location of package manifests
     patterns: ["*"]
     ignore:
-      - dependency-name: "astro-seo-schema"
+      - dependency-name: "typescript"
         versions: ["7.x"]
     multi-ecosystem-group: "infrastructure"
 

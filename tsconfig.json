@@ -12,11 +12,5 @@
 			"@/site-config": ["./src/site.config.ts"]
 		}
 	},
-	"contentMappers": [
-		{
-			"package": "@astrojs/ts-content-mapper",
-			"extensions": [".astro"]
-		}
-	],
 	"exclude": ["node_modules", "**/node_modules/*", ".vscode", "dist"]
 }
