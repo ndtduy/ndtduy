@@ -1,0 +1,10 @@
+diff --git a/dist/Schema.astro b/dist/Schema.astro
+index 4eae05db004898ff4a794588ee544f9721b0d11f..7c74bd397ca0ef0e650dfb5ad7b36a8c43aa78ff 100644
+--- a/dist/Schema.astro
++++ b/dist/Schema.astro
+@@ -11,4 +11,4 @@ export type Props<T extends Thing> = {
+ const { item, space } = Astro.props;
+ ---
+ 
+-<script type="application/ld+json" set:html={JsonLd(item, space)} />
++<script type="application/ld+json" set:html={JsonLd(item as WithContext<Thing>, space)} />

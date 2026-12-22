@@ -1,11 +1,16 @@
 <script>
 	const diagrams = document.querySelectorAll("pre.mermaid");
 	if (diagrams.length) {
-		const observer = new IntersectionObserver((entries) => {
-			if (!entries.some((entry) => entry.isIntersecting)) return;
-			observer.disconnect();
-			import("../../scripts/mermaid").catch((error) => console.error("Could not load Mermaid", error));
-		}, { rootMargin: "200px" });
+		const observer = new IntersectionObserver(
+			(entries) => {
+				if (!entries.some((entry) => entry.isIntersecting)) return;
+				observer.disconnect();
+				import("../../scripts/mermaid").catch((error) =>
+					console.error("Could not load Mermaid", error),
+				);
+			},
+			{ rootMargin: "200px" },
+		);
 		diagrams.forEach((diagram) => observer.observe(diagram));
 	}
 </script>

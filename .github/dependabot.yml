@@ -15,10 +15,10 @@ updates:
     directory: "/" # Location of package manifests
     patterns: ["*"]
     ignore:
-      - dependency-name: "typescript"
+      - dependency-name: "astro-seo-schema"
         versions: ["7.x"]
     multi-ecosystem-group: "infrastructure"
-    
+
   - package-ecosystem: "github-actions"
     directory: "/"
     patterns: ["*"]
