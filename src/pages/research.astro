@@ -1,8 +1,8 @@
 ---
+import { Schema } from "astro-seo-schema";
 import { publication } from "@/data/publication";
 import PageLayout from "@/layouts/Base.astro";
 import { absoluteUrl } from "@/utils/path";
-import { Schema } from "astro-seo-schema";
 
 const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 ---
@@ -30,39 +30,57 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 		}}
 	/>
 	<section class="work" aria-labelledby="work-label">
-		<div class="research-label" id="research-interests">Research Interests</div>
+		<div class="research-label" id="research-interests">
+			Research Interests
+		</div>
 		<p class="intro">
-			I am passionate about understanding and advancing the capabilities of AI models in meaningful aspects while keeping their safety and trustworthiness in mind. I am curious about my research and excited by its potential impact.
+			I am passionate about understanding and advancing the capabilities of AI models in meaningful
+			aspects while keeping their safety and trustworthiness in mind. I am curious about my research
+			and excited by its potential impact.
 		</p>
 		<div class="interests" id="interests">
-			<p><b>LLMs/Multimodality</b></p>
-			<span class="sep"><b>·</b></span>
-			<p><b>Information Retrieval & RAG</b></p>
-			<span class="sep"><b>·</b></span>
-			<p><b>Trustworthy AI & Robustness</b></p>
-			<span class="sep"><b>·</b></span>
-			<p><b>Embodied AI, Edge AI</b></p>
+			<p>
+				<b>LLMs/Multimodality</b>
+			</p>
+			<span class="sep">
+				<b>·</b>
+			</span>
+			<p>
+				<b>Information Retrieval & RAG</b>
+			</p>
+			<span class="sep">
+				<b>·</b>
+			</span>
+			<p>
+				<b>Trustworthy AI & Robustness</b>
+			</p>
+			<span class="sep">
+				<b>·</b>
+			</span>
+			<p>
+				<b>Embodied AI, Edge AI</b>
+			</p>
 		</div>
-		<div class="research-label" id="section-label">Publication</div>
+		<div class="research-label" id="section-label">
+			Publication
+		</div>
 		<ul class="work-list">
-			{
-				publication.map((item) => (
-					<li>
-						<a href={item.href} rel="noreferrer" target="_blank">
-							<div class="head">
-								<span class="name">{item.name}</span>
-								{item.badge && <span class="badge">{item.badge}</span>}
-							</div>
-							<p>
+			{publication.map((item) => (
+				<li>
+					<a href={item.href} rel="noreferrer" target="_blank">
+						<div class="head">
+							<span class="name">{item.name}</span>
+							{item.badge && <span class="badge">{item.badge}</span>}
+						</div>
+						<p>
 							{item.publ}
 							<span class="sep">·</span>
 							{item.date}
-							</p>
-							<p class="href-desc">{item.href}</p>
-						</a>
-					</li>
-				))
-			}
+						</p>
+						<p class="href-desc">{item.href}</p>
+					</a>
+				</li>
+			))}
 		</ul>
 	</section>
 </PageLayout>

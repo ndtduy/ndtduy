@@ -1,5 +1,9 @@
 export {};
 
+// import { htmlLabels } from '@mermaid-js/plugin-html-labels';
+
+// await mermaid.registerPlugins([htmlLabels]); // htmlLabels: true
+
 const diagrams = Array.from(document.querySelectorAll<HTMLElement>("pre.mermaid"));
 if (diagrams.length) {
 	const sources = new Map(diagrams.map((node) => [node, node.textContent ?? ""]));
@@ -43,8 +47,7 @@ if (diagrams.length) {
 						noteBorderColor: palette.border,
 						noteTextColor: palette.text,
 					},
-					flowchart: { htmlLabels: false, curve: "linear" },
-					themeCSS: ".edgeLabel .label rect { opacity: 1; }",
+					flowchart: { curve: "linear" },
 				});
 				for (const [node, source] of sources) {
 					try {

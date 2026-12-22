@@ -7,16 +7,32 @@ const year = new Date().getFullYear();
 
 <footer class="site-footer">
 	<div class="left">
-		<span>&copy; {year} {<a href="https://ndtduy.com" rel="noopener">ndtduy.com</a>}</span>
+		<span>
+			&copy; {year}{" "}
+			{
+				<a href="https://ndtduy.com" rel="noopener">
+					ndtduy.com
+				</a>
+			}
+		</span>
 		{!siteConfig.hideThemeCredit && (
 			<span class="theme-credit">
-				🚀 Powered by <a href="https://astro.build" rel="noopener" target="_blank">Astro</a> & <a href="https://developers.cloudflare.com/workers/" rel="noopener" target="_blank">Cloudflare Workers</a>
+				🚀 Powered by{" "}
+				<a href="https://astro.build" rel="noopener" target="_blank">
+					Astro
+				</a>{" "}
+				&{" "}
+				<a href="https://developers.cloudflare.com/workers/" rel="noopener" target="_blank">
+					Cloudflare Workers
+				</a>
 			</span>
 		)}
 	</div>
 	<div class="right">
 		<a href={withBase("/sitemap-0.xml")}>Sitemap</a>
-		<span class="sep" aria-hidden="true">·</span>
+		<span class="sep" aria-hidden="true">
+			·
+		</span>
 		<a href={withBase("/rss.xml")}>RSS</a>
 	</div>
 </footer>

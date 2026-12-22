@@ -18,7 +18,7 @@ updates:
       - dependency-name: "typescript"
         versions: ["7.x"]
     multi-ecosystem-group: "infrastructure"
-    
+
   - package-ecosystem: "github-actions"
     directory: "/"
     patterns: ["*"]
