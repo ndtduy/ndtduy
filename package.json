@@ -22,7 +22,7 @@
 	"dependencies": {
 		"@astrojs/check": "^0.9.12",
 		"@astrojs/markdown-remark": "7.4.0",
-		"@astrojs/mdx": "8.2.0",
+		"@astrojs/mdx": "8.2.1",
 		"@astrojs/partytown": "^2.1.9",
 		"@astrojs/rss": "4.0.20",
 		"@astrojs/sitemap": "3.7.8",
@@ -33,7 +33,7 @@
 		"@fontsource-variable/space-grotesk": "^5.3.1",
 		"@mermaid-js/plugin-html-labels": "^13.0.0",
 		"@playform/compress": "^0.2.6",
-		"astro": "^7.5.2",
+		"astro": "^7.5.3",
 		"astro-expressive-code": "^0.44.4",
 		"astro-icon": "^1.2.0",
 		"astro-robots-txt": "^1.0.0",
@@ -75,6 +75,6 @@
 		"rehype-unwrap-images": "^1.0.0",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"wrangler": "^4.176.1"
+		"wrangler": "^4.176.2"
 	}
 }
