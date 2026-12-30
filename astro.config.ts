@@ -5,9 +5,11 @@ import partytown from "@astrojs/partytown";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "astro/config";
-import expressiveCode from "astro-expressive-code";
+import astroExpressiveCode from "astro-expressive-code";
 import icon from "astro-icon";
-import robotsTxt from "astro-robots-txt";
+import llmsTxt from "astro-llms-txt";
+import purgecss from "astro-purgecss";
+import robots from "astro-seo-robots";
 import webmanifest from "astro-webmanifest";
 import rehypeExternalLinks from "rehype-external-links";
 import rehypeKatex from "rehype-katex";
@@ -45,7 +47,7 @@ export default defineConfig({
 		...(siteConfig.analytics?.googleAnalyticsId
 			? [partytown({ config: { forward: ["dataLayer.push"] } })]
 			: []),
-		expressiveCode(expressiveCodeOptions),
+		astroExpressiveCode(expressiveCodeOptions),
 		icon(),
 		sitemap({
 			changefreq: "weekly",
@@ -64,7 +66,8 @@ export default defineConfig({
 			},
 		}),
 		mdx(),
-		robotsTxt(),
+		robots(),
+		llmsTxt(),
 		webmanifest({
 			// See: https://github.com/alextim/astro-lib/blob/main/packages/astro-webmanifest/README.md
 			name: siteConfig.title,
@@ -99,6 +102,9 @@ export default defineConfig({
 			},
 		}),
 		(await import("@playform/compress")).default(),
+		purgecss({
+			strategy: "default",
+		}),
 	],
 	// Astro 7 defaults to Sätteri; opt back into remark/rehype. Plugins go
 	// inside unified() only — top-level arrays would double-run them.
