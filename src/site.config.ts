@@ -12,7 +12,7 @@ export const siteConfig: SiteConfig = {
 		},
 	},
 	description:
-		"My name is Tuong-Duy, and I’m a Master student at & previously graduated from VNUHCM-University of Science.",
+		"My name is Tuong-Duy, and I am a Master student at & previously graduated from VNUHCM-University of Science.",
 	lang: "en-US",
 	ogLocale: "en_US",
 	sortPostsByUpdatedDate: false,
